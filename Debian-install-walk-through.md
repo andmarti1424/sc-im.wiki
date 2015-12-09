@@ -1,0 +1,50 @@
+As privileged (root) user  
+```
+apt-get install libzip-dev libxml2-dev bison  libncurses5-dev
+```
+(probably overkill for just gcc)
+```
+apt-get install build-essential
+```
+
+Some prefer to keep local packages more isolated by using stow.    
+Makefile edits below reflect stow location
+```
+apt-get install stow
+```
+
+As regular user
+```
+git clone https://github.com/andmarti1424/sc-im.git
+cd sc-im/
+# select latest tagged release
+git checkout -b local-debian-v0.2.1 v0.2.1
+cd src/
+editor Makefile
+```
+Changes to make to Makefile  
+xlsreader was not found in main-line Debian.
+```
+-prefix=/usr
++prefix=/usr/local/stow/sc-im
+-DFLT_PAGER := -DDFLT_PAGER=\"less\"
++DFLT_PAGER := -DDFLT_PAGER=\"pager\"
+-#YACC := bison -y
++YACC := bison -y
+-XLSX :=
+-#XLSX := -DXLSX
++#XLSX :=
++XLSX := -DXLSX
+-LDLIBS := -lm -lncurses
++#LDLIBS := -lm -lncurses
++LDLIBS := -lm -lncurses -lzip -lxml2
+```
+As regular user (continued)
+```
+make
+make install
+```
+as privileged (staff) user
+```
+stow --dir=/usr/local/stow sc-im
+```
