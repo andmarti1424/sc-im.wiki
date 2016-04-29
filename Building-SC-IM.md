@@ -24,9 +24,10 @@ Setup MACOSX in Makefile.
 
 Some OSX users report these to be necessary as well, for SC-IM to be built:
 
-- brew install ncurses
-- brew link ncurses
-
+```bash
+brew install ncurses
+brew link ncurses
+```
 You should see a bunch of /usr/local/lib/libncursesw* file links needed by SC-IM.
 
 
