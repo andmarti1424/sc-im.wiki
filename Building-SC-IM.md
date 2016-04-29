@@ -28,3 +28,14 @@ Some OSX users report these to be necessary as well, for SC-IM to be built:
 - brew link ncurses
 
 You should see a bunch of /usr/local/lib/libncursesw* file links needed by SC-IM.
+
+
+Build instructions for ArchLinux
+--------------------------------
+You might need to create some symlinks for ncursesw headers be found by SCIM
+
+if [[ `whereis ncursesw` == "ncursesw: /usr/include/ncursesw" ]]; then
+    mkdir /usr/include/ncursesw
+    cd /usr/include/ncursesw
+    ln -s ../{cursesapp.h,cursesf.h,curses.h,cursesm.h,cursesp.h,cursesw.h,cursslk.h,eti.h,etip.h,form.h,menu.h,nc_tparm.h,ncurses_dll.h,ncurses.h,panel.h,termcap.h,term_entry.h,term.h,tic.h,unctrl.h} ./
+fi
