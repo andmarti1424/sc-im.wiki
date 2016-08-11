@@ -2,7 +2,7 @@ You can compile scim with libxls. Just compile the xls library from sourceforge.
  libxlsreader
 [http://libxls.sourceforge.net/](http://libxls.sourceforge.net/)
 
-then follow  the wiki on debian (except stow) with these modifications
+
 in the makefile
 ---------------
 1)add this line 
