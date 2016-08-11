@@ -1,0 +1,21 @@
+You can compile scim with libxls. Just compile the xls library from sourceforge. 
+ libxlsreader
+http://libxls.sourceforge.net/
+
+then follow exactly the wiki on debian with these modifications
+in the makefile
+---------------
+add this line 
+LDFLAGS="-L/usr/local/libxls/lib"
+
+change this line to 
+CFLAGS := $(LINUX) $(FREEBSD) $(NETBSD) $(MACOSX) -O2 -Wall -pipe -g -I/usr/include/libxml2 -I/usr/local/libxls/include/libxls -I/usr/local/libxls/include
+
+and change LDLIBS to : 
+LDLIBS := -lm -lncursesw -lxlsreader -lzip -lxml2
+
+
+then in the file xls.c change  the line : 
+    xls_close(pWB);
+to this
+    xls_close_WB(pWB);
