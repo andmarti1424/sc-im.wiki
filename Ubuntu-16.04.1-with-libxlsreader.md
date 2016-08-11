@@ -12,11 +12,11 @@ in the makefile
 2) change CFLAGS  to 
 `CFLAGS := $(LINUX) $(FREEBSD) $(NETBSD) $(MACOSX) -O2 -Wall -pipe -g -I/usr/include/libxml2 -I/usr/local/libxls/include/libxls -I/usr/local/libxls/include
 `
-and change LDLIBS to : 
+3)and change LDLIBS to : 
 `LDLIBS := -lm -lncursesw -lxlsreader -lzip -lxml2
 `
 
-then in the file xls.c change  the line : 
+4)then in the file xls.c change  the line : 
  `   xls_close(pWB);
 `
 to this
