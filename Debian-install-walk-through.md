@@ -37,7 +37,7 @@ xlsreader was not found in main-line Debian.
 +XLSX := -DXLSX
 -LDLIBS := -lm -lncurses
 +#LDLIBS := -lm -lncurses
-+LDLIBS := -lm -lncurses -lzip -lxml2
++LDLIBS := -lm -lncursesw -lzip -lxml2
 ```
 As regular user (continued)
 ```
