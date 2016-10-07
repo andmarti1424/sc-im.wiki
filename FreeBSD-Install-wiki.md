@@ -9,9 +9,12 @@ pkg install pkgconf
 pkg install ncurses
 ```
 
+
 **clone latest commit in depgraph branch**
 
 ```git clone https://github.com/andmarti1424/sc-im```
+
+
 
 **edit src/Makefile**
 
@@ -25,10 +28,12 @@ LINUX := -DLINUX
 ```
 
 
+
 **build it**
 ```
 gmake
 ```
+
 
 **execute it**
 ```
