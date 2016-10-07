@@ -37,3 +37,6 @@ If you prefer white background, rather than black one, just add the following to
 `color "type=CELL_ERROR fg=RED bg=WHITE"`
 
 `color "type=CELL_NEGATIVE fg=GREEN bg=WHITE"`
+
+You can also add the following command:
+REDEFINE_COLOR "WHITE" 1000 1000 1000
