@@ -15,12 +15,13 @@ apt-get install stow
 
 As regular user
 ```
+# if you want to build a tagged release:
 git clone https://github.com/andmarti1424/sc-im.git
 cd sc-im/
-# select tagged release v0.2.1
+# select for example tagged release v0.2.1
 git checkout -b local-debian-v0.2.1 v0.2.1
 
-# if you dont want a tagged release, and you want latest commit at depgraph branch just do:
+# if you want latest commit at depgraph branch, just do:
 git clone https://github.com/andmarti1424/sc-im
 
 cd src/
