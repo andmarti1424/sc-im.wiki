@@ -19,7 +19,6 @@ uncomment ```FREEBSD := -DFREEBSD``` line
 and comment the ```LINUX``` one.
 
 **build it**
-
 ```gmake```
 
 **execute it**
