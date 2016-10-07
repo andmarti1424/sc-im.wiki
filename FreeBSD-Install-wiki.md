@@ -19,11 +19,10 @@ uncomment
 ```
 FREEBSD := -DFREEBSD
 ```
-and comment the
+and comment
 ```
-LINUX
+LINUX := -DLINUX
 ```
-line.
 
 
 **build it**
