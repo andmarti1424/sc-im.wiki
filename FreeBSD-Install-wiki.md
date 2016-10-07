@@ -18,8 +18,11 @@ pkg install ncurses
 uncomment ```FREEBSD := -DFREEBSD``` line
 and comment the ```LINUX``` one.
 
+
 **build it**
-```gmake```
+```
+gmake
+```
 
 **execute it**
 
