@@ -10,14 +10,18 @@ pkg install ncurses
 ```
 
 **clone latest commit in depgraph branch**
+
 ```git clone https://github.com/andmarti1424/sc-im```
 
 **edit src/Makefile**
+
 uncomment ```FREEBSD := -DFREEBSD``` line
-and comment the LINUX one.
+and comment the ```LINUX``` one.
 
 **build it**
+
 ```gmake```
 
 **execute it**
+
 ```./scim```
