@@ -17,8 +17,12 @@ As regular user
 ```
 git clone https://github.com/andmarti1424/sc-im.git
 cd sc-im/
-# select latest tagged release
+# select tagged release v0.2.1
 git checkout -b local-debian-v0.2.1 v0.2.1
+
+# if you dont want a tagged release, and you want latest commit at depgraph branch just do:
+git clone https://github.com/andmarti1424/sc-im
+
 cd src/
 editor Makefile
 ```
