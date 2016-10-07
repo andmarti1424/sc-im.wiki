@@ -15,8 +15,11 @@ pkg install ncurses
 
 **edit src/Makefile**
 
-uncomment ```FREEBSD := -DFREEBSD``` line
-and comment the ```LINUX``` one.
+uncomment
+```FREEBSD := -DFREEBSD```
+and comment the
+```LINUX```
+line.
 
 
 **build it**
@@ -25,5 +28,6 @@ gmake
 ```
 
 **execute it**
-
-```./scim```
+```
+./scim
+```
