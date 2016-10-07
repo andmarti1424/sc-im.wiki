@@ -16,9 +16,13 @@ pkg install ncurses
 **edit src/Makefile**
 
 uncomment
-```FREEBSD := -DFREEBSD```
+```
+FREEBSD := -DFREEBSD
+```
 and comment the
-```LINUX```
+```
+LINUX
+```
 line.
 
 
