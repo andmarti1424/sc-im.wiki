@@ -35,6 +35,7 @@ You should see a bunch of /usr/local/lib/libncursesw* file links needed by SC-IM
 Build instructions for ArchLinux
 --------------------------------
 You might need to create some symlinks for ncursesw headers be found by SC-IM
+NOTE: This was not needed in my Arch installation.
 
 ```bash
 if [[ `whereis ncursesw` == "ncursesw: /usr/include/ncursesw" ]]; then
