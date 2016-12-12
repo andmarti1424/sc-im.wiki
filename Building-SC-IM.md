@@ -17,7 +17,7 @@ Build instructions for FreeBSD
 ------------------------------
 Use gmake and bison for building.
 Setup FREEBSD in Makefile.
-
+See [this wiki](https://github.com/andmarti1424/sc-im/wiki/FreeBSD-Install-wiki) for more details.
 
 Build instructions for OSX
 --------------------------
