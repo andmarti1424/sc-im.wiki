@@ -7,28 +7,29 @@ This will prevent to have problems with special characters (extended ascii chars
 
 Build instructions for NetBSD
 -----------------------------
-Use gmake and bison.
-Make sure to have ncurses library or a symlink to it in the library directory.
-Setup NETBSD in Makefile and other variables, acording to the previous comments.
-Replace -lncurses with -lcurses in Makefile.
+* Use gmake and bison.
+* Make sure to have ncurses library or a symlink to it in the library directory.
+* Setup NETBSD in Makefile and other variables, acording to the previous comments.
+* Replace -lncurses with -lcurses in Makefile.
 
 
 Build instructions for FreeBSD
 ------------------------------
-Use gmake and bison for building.
-Setup FREEBSD in Makefile.
-See [this wiki](https://github.com/andmarti1424/sc-im/wiki/FreeBSD-Install-wiki) for more details.
+* Use gmake and bison for building.
+* Setup FREEBSD in Makefile.
+* See [this wiki](https://github.com/andmarti1424/sc-im/wiki/FreeBSD-Install-wiki) for more details.
 
 Build instructions for OSX
 --------------------------
-Uncomment MACOSX variable in Makefile and comment LINUX variable.
-get brew installed if its not already set up: 
+* Uncomment MACOSX variable in Makefile and comment LINUX variable.
+* get brew installed if its not already set up: 
 ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```brew install homebrew/dupes/ncurses
-```git clone https://github.com/andmarti1424/sc-im
-```brew link --force ncurses
+brew install homebrew/dupes/ncurses
+git clone https://github.com/andmarti1424/sc-im
+brew link --force ncurses
+```
 You should see now a bunch of /usr/local/lib/libncursesw* file links needed by SC-IM.
-```make
+```make```
 
 Build instructions for ArchLinux
 --------------------------------
