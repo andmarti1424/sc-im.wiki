@@ -34,6 +34,7 @@ You should see now a bunch of /usr/local/lib/libncursesw* file links needed by S
 ```
 make
 ```
+* If you have problem with colors see [this] (https://github.com/andmarti1424/sc-im/issues/107)
 
 Build instructions for ArchLinux
 --------------------------------
