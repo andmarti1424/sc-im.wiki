@@ -23,13 +23,16 @@ Build instructions for OSX
 --------------------------
 1. Uncomment MACOSX variable in Makefile and comment LINUX variable.
 2. get brew installed if its not already set up: 
-``ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
-3. ``brew install homebrew/dupes/ncurses
-4. ``git clone https://github.com/andmarti1424/sc-im
-5. ``brew link --force ncurses
+``ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``
+3.
+``brew install homebrew/dupes/ncurses``
+4.
+``git clone https://github.com/andmarti1424/sc-im``
+5.
+``brew link --force ncurses``
 You should see now a bunch of /usr/local/lib/libncursesw* file links needed by SC-IM.
-6. ``make
+6.
+``make``
 
 
 Build instructions for ArchLinux
