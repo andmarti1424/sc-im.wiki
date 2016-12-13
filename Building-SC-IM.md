@@ -21,19 +21,14 @@ See [this wiki](https://github.com/andmarti1424/sc-im/wiki/FreeBSD-Install-wiki)
 
 Build instructions for OSX
 --------------------------
-1. Uncomment MACOSX variable in Makefile and comment LINUX variable.
-2. get brew installed if its not already set up: 
-``ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``
-3.
-``brew install homebrew/dupes/ncurses``
-4.
-``git clone https://github.com/andmarti1424/sc-im``
-5.
-``brew link --force ncurses``
+Uncomment MACOSX variable in Makefile and comment LINUX variable.
+get brew installed if its not already set up: 
+```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```brew install homebrew/dupes/ncurses
+```git clone https://github.com/andmarti1424/sc-im
+```brew link --force ncurses
 You should see now a bunch of /usr/local/lib/libncursesw* file links needed by SC-IM.
-6.
-``make``
-
+```make
 
 Build instructions for ArchLinux
 --------------------------------
