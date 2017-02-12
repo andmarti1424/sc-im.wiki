@@ -16,9 +16,3 @@ in the makefile
 3)and change LDLIBS to : 
 `LDLIBS := -lm -lncursesw -lxlsreader -lzip -lxml2
 `
-
-4)then in the file xls.c change  the line : 
- `   xls_close(pWB);
-`
-to this
-`    xls_close_WB(pWB);`
