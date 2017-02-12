@@ -1,26 +1,37 @@
 
-#Follow these steps to get SC-IM built in FreeBSD
+# Follow these steps to get SC-IM built on FreeBSD
+
+## Install dependencies
 ```
-pkg install gmake
-pkg install bison
-pkg install git
-pkg install pkgconf
+# pkg install gmake bison git pkgconf
 ```
-
-**clone latest commit in depgraph branch**
-
-```git clone https://github.com/andmarti1424/sc-im```
-
-**edit src/Makefile**
-
-**build it**
-
+For the optional XLSX (OOXML) support you will need `libxml2` and `libzip`:
 ```
-make
+# pkg install libxml2 libzip
+```
+For the optional XLS support you will need `libxls`
+```
+# pkg install libxls
 ```
 
-**execute it**
-
+## Get the latest sources from GitHub:
 ```
-./scim
+$ git clone https://github.com/andmarti1424/sc-im
+```
+
+## Build it
+Building is done in the `src` directory.
+```
+$ cd src
+$ make
+```
+
+To build with XLS support, you will need to set up `CFLAGS` and `LDLIBS` to include the requisite `libxls` bits:
+```
+$ env CFLAGS="-DXLS -I/usr/local/include" LDLIBS="-L/usr/local/lib -lxlsreader" make
+```
+
+## Execute it
+```
+$ ./scim
 ```
