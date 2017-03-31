@@ -10,19 +10,16 @@ Build instructions for NetBSD
 -----------------------------
 * Use gmake and bison.
 * Make sure to have ncurses library or a symlink to it in the library directory.
-* Setup NETBSD in Makefile and other variables, acording to the previous comments.
-* Replace -lncurses with -lcurses in Makefile.
+* If you have problems not finding ncurses library, replace -lncurses with -lcurses in Makefile.
 
 
 Build instructions for FreeBSD
 ------------------------------
 * Use gmake and bison for building.
-* Setup FREEBSD in Makefile.
 * See [this wiki](https://github.com/andmarti1424/sc-im/wiki/FreeBSD-Install-wiki) for more details.
 
 Build instructions for OSX
 --------------------------
-* Uncomment MACOSX variable in Makefile and comment LINUX variable.
 * get brew installed if its not already set up: 
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
