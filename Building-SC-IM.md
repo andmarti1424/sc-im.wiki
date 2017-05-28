@@ -43,7 +43,7 @@ brew install libxml2
 # sets up scim Makefile to find libxml2 library
 export PKG_CONFIG_PATH=/usr/local/opt/libxml2/lib/pkgconfig
 
-# this has no brew install formula
+#libxlsxwriter is needed for export, has no brew install formula
 git clone https://github.com/jmcnamara/libxlsxwriter.git
 cd libxlsxwriter
 make
