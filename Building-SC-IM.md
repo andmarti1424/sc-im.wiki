@@ -33,6 +33,31 @@ make
 ```
 * If you have problem with colors see [this] (https://github.com/andmarti1424/sc-im/issues/107)
 
+If you want to build with xlsx import and export on OSX.
+```
+# necessary for xlsx import
+brew install libzip 
+# necessary for xlsx import
+brew install libxml2 
+
+# sets up scim Makefile to find libxml2 library
+export PKG_CONFIG_PATH=/usr/local/opt/libxml2/lib/pkgconfig
+
+# this has no brew install formula
+git clone https://github.com/jmcnamara/libxlsxwriter.git
+cd libxlsxwriter
+make
+
+# links into /usr/include where the scim Makefile is looking to determine presence of xlsxwriter library
+sudo ln -s `pwd`/include/xlsxwriter.h  /usr/include/
+sudo ln -s `pwd`/include/xlsxwriter /usr/include/
+
+sudo ln -s `pwd`/lib/libxlsxwriter.a /usr/lib/
+sudo ln -s `pwd`/lib/libxlsxwriter.dylib /usr/lib/
+
+```
+then go into sc-im/src folder and make.
+
 Build instructions for ArchLinux
 --------------------------------
 You might need to create some symlinks for ncursesw headers be found by SC-IM
