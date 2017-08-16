@@ -1,6 +1,6 @@
 As privileged (root) user  
 ```
-apt-get install libzip-dev libxml2-dev bison  libncurses5-dev
+apt-get install libzip-dev libxml2-dev bison  libncurses5-dev libncursesw5-dev
 ```
 (probably overkill for just gcc)
 ```
