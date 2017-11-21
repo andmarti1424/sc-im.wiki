@@ -1,6 +1,7 @@
 You can compile scim with libxls. Just compile the xls library from sourceforge. 
  libxlsreader
 [http://libxls.sourceforge.net/](http://libxls.sourceforge.net/)
+Note that this instructions may be out of date.
 
 
 in the makefile
