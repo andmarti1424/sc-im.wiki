@@ -33,3 +33,5 @@ If you need to link the sc-im binaries to your bin directory run:
 ```bash
 sudo ln -s $(which scim) /bin/scim
 ```
+
+This does not build with Gnuplot so you cannot pot lines.  Will update the wiki when I figure this out.
