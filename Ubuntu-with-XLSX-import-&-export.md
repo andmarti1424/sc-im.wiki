@@ -23,7 +23,7 @@ $ make
 $ sudo make install
 ```
 
-Type `scim` at the command line prompt to run the program.
+Type `sc-im` at the command line prompt to run the program.
 
 For legacy `.xls` file reading support, please refer to [this wiki page](https://github.com/andmarti1424/sc-im/wiki/Ubuntu-16.04.1-with-libxlsreader).
 
