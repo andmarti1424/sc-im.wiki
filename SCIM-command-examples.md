@@ -1,4 +1,4 @@
-``e = edit number
+`e = edit number
 E = edit text
 b = back
 w = forward
@@ -41,4 +41,4 @@ Zr, Zc — zap (hide) row or column.
 sr, sc — show row or column.
 @ — force re-calculation.
 e — edit a numeric value.
-E — edit a string value.''
+E — edit a string value.`
