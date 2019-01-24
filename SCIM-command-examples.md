@@ -1,82 +1,78 @@
 ## Basic 
 
-@ — force re-calculation
+`@` — force re-calculation
 
-= — enter a numeric value (25 or F13-D14) or formula (@sum(A2:A145)).
+`=` — enter a numeric value (25 or F13-D14) or formula (@sum(A2:A145)).
 
-< — insert left-justified text.
+`<` — insert left-justified text.
 
-\ — insert centered text.
+`\` — insert centered text.
 
-\> — insert right-justified text.
+`\>` — insert right-justified text.
 
-x — remove cell.
+`x` — remove cell.
 
-e — edit a numeric value (vi-style editing)
+`e` — edit a numeric value (vi-style editing)
 
-E — edit a string value (vi-style editing)
+`E` — edit a string value (vi-style editing)
 
-b — back
+`b` — back
 
-w — forward
+`w` — forward
 
-r — redo
+`r` — redo
 
-=@avg(B1:B4)
+`Pc` — paste and adjust cell references: Pc
 
-=@sum(A2:A10)
+## Formulas
 
-Pc — paste and adjust cell references: Pc
+`=@avg(B1:B4)`
+
+`=@sum(A2:A10)`
 
 ## Formatting
 
-fl — increase column width
+`fl` — increase column width
 
-fh — decrease column width
+`fh` — decrease column width
 
 ## Navigation
 
 You can use arrow keys...
 
-hjkl — vi keys motion (or cursor keys).
+`h`, `j`, `k`, `l` — vi keys motion (or cursor keys).
 
-gB13 — go to cell B13.
+`gB13` — go to cell B13.
 
 Ctrl-f, Ctrl-b — page up or down (also pgup, pgdown).
 
 ## Insert, delete, hide, ahow
 
-ir, ic — insert row, insert column.
+`ir`, `ic` — insert row, insert column, eg. `5ir` to insert 5 rows
 
-dd — delete
+`dr`, `yr`, `pr` — delete row, yank row, put row.
 
-5ir — insert 5 rows
+`dc`, `yc`, `pc` — delete column, yank, put column.
 
-dr, yr, pr — delete row, yank row, put row.
+`dd`, `yd`, `pd` — delete, yank, put a cell, eg. `9dc` to delete 9 columns
 
-dc, yc, pc — delete column, yank, put column.
+`Zr`, `Zc` — zap (hide) row or column, eg. `30Zr` to zap 30 rows
 
-dd, yd, pd — delete, yank, put a cell.
-
-9dc — delete 9 columns
-
-Zr, Zc — zap (hide) row or column, eg. 30Zr — zap 30 rows
-
-sr, sc — show row or column
+`sr`, `sc` — show row or column
 
 ## Marking cells
 
-ma (mb, mc and so on) — “mark” cell as a (or b, or c and so on).
+`ma` (`mb`, `mc`, etc.) — “mark” cell as a (or b, or c, etc).
 
-ca (cb, cc and so on) — copy contents previously marked with ma.
+`ca` (`cb`, `cc`, etc.) — copy contents previously marked with `ma`.
 
 ## File-handling
 
-W<filename.asc> — write plain-text file.
+`W`<filename.asc> — write plain-text file.
 
-P<filename.sc> — write an .sc file.
+`P`<filename.sc> — write an .sc file.
 
-G<filename.sc> — read (“get”) an .sc file.
+`G`<filename.sc> — read (“get”) an .sc file.
 
 ## Importing `xlsx`  formulas
 
