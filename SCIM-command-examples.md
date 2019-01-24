@@ -1,54 +1,6 @@
-e = edit number
+## Basic 
 
-E = edit text
-
-b = back
-
-w = forward
-
-dd = delete
-
-r = redo
-
-5ir = insert 5 rows
-
-9dr = delete 9 rows download
-
-=@avg(B1:B4)  = average contents of B1:B4
-
-=@sum(A2:A10)
-
-To paste and adjust cell references: Pc
-
-To import  xlsx  formulas: scim --xlsx_readformulas test.xlsx
-30Zr = zap 30 rows
-
-sc /usr/share/doc/sc/tutorial.sc
-
-http://n-t-roff.github.io/sc.1.html
-
-fl = increase column width
-
-fh = decrease column width
-
-
-hjkl — vi keys motion (or cursor keys).
-
-gB13 — go to cell B13.
-
-ir, ic — insert row, insert column.
-
-ma (mb, mc and so on) — “mark” cell as a (or b, or c and so on).
-
-ca (cb, cc and so on) — copy contents previously marked with ma.
-
-Ctrl-f, Ctrl-b — page up or down (also pgup, pgdown).
-
-dr, yr, pr — delete row, yank row, put row.
-
-dc, yc, pc — delete column, yank, put column.
-
-dd, yd, pd — delete, yank, put a cell.
+@ — force re-calculation
 
 = — enter a numeric value (25 or F13-D14) or formula (@sum(A2:A145)).
 
@@ -56,9 +8,69 @@ dd, yd, pd — delete, yank, put a cell.
 
 \ — insert centered text.
 
-> — insert right-justified text.
+\> — insert right-justified text.
 
 x — remove cell.
+
+e — edit a numeric value (vi-style editing)
+
+E — edit a string value (vi-style editing)
+
+b — back
+
+w — forward
+
+r — redo
+
+=@avg(B1:B4)
+
+=@sum(A2:A10)
+
+Pc — paste and adjust cell references: Pc
+
+## Formatting
+
+fl — increase column width
+
+fh — decrease column width
+
+## Navigation
+
+You can use arrow keys...
+
+hjkl — vi keys motion (or cursor keys).
+
+gB13 — go to cell B13.
+
+Ctrl-f, Ctrl-b — page up or down (also pgup, pgdown).
+
+## Insert, delete, hide, ahow
+
+ir, ic — insert row, insert column.
+
+dd — delete
+
+5ir — insert 5 rows
+
+dr, yr, pr — delete row, yank row, put row.
+
+dc, yc, pc — delete column, yank, put column.
+
+dd, yd, pd — delete, yank, put a cell.
+
+9dc — delete 9 columns
+
+Zr, Zc — zap (hide) row or column, eg. 30Zr — zap 30 rows
+
+sr, sc — show row or column
+
+## Marking cells
+
+ma (mb, mc and so on) — “mark” cell as a (or b, or c and so on).
+
+ca (cb, cc and so on) — copy contents previously marked with ma.
+
+## File-handling
 
 W<filename.asc> — write plain-text file.
 
@@ -66,12 +78,18 @@ P<filename.sc> — write an .sc file.
 
 G<filename.sc> — read (“get”) an .sc file.
 
-Zr, Zc — zap (hide) row or column.
+## Importing `xlsx`  formulas
 
-sr, sc — show row or column.
+    scim --xlsx_readformulas test.xlsx
 
-@ — force re-calculation.
+## Other resources
 
-e — edit a numeric value.
+* The embedded help is launched using command `:help`
 
-E — edit a string value.`
+* `sc` includes a tutorial that you can launch from the command-line: 
+
+    sc /usr/share/doc/sc/tutorial.sc
+
+* The `man` page for `sc` is available online at:
+
+    http://n-t-roff.github.io/sc.1.html
