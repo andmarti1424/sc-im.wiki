@@ -2,7 +2,7 @@
 
 `@` — force re-calculation
 
-`=` — enter a numeric value (25 or F13-D14) or formula (@sum(A2:A145)).
+`=` — enter a numeric value (eg, `25`, `F13-D14`) or formula (eg. `@sum(A2:A145)`).
 
 `<` — insert left-justified text.
 
