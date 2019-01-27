@@ -8,7 +8,7 @@
 
 `\` — insert centered text.
 
-`\>` — insert right-justified text.
+`>` — insert right-justified text.
 
 `x` — remove cell.
 
