@@ -1,13 +1,16 @@
-Download libxls
+## Download libxls
+
 https://sourceforge.net/projects/libxls/files/libxls-1.4.0.zip/download
 
-Modify Makefile
-CFLAGS += -DXLS -I/usr/local/libxls/include
-LDFLAGS += -L/usr/local/libxls/lib
-LDLIBS += -lxlsreader
+## Modify Makefile
 
-export LD_LIBRARY_PATH=/usr/local/libxls/lib
+    CFLAGS += -DXLS -I/usr/local/libxls/include
+    LDFLAGS += -L/usr/local/libxls/lib
+    LDLIBS += -lxlsreader
 
-build sc-im:
-make
-make install
+    export LD_LIBRARY_PATH=/usr/local/libxls/lib
+
+## build sc-im
+
+    make
+    make install
