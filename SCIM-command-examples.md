@@ -46,7 +46,7 @@ You can use arrow keys...
 
 Ctrl-f, Ctrl-b — page up or down (also pgup, pgdown).
 
-## Insert, delete, hide, ahow
+## Insert, delete, hide, show
 
 `ir`, `ic` — insert row, insert column, eg. `5ir` to insert 5 rows
 
