@@ -1,19 +1,17 @@
-# Dependencies
+## Setup
 
-To install the dependencies for this package, run
-
-```bash
+First, install the required dependencies:
+```sh
 sudo dnf install libzip-devel libxml2-devel ncurses-devel byacc git gcc gnuplot
 ```
 
-# Clone Repo
-
-```bash
+Then, clone the repo:
+```sh
 git clone https://github.com/andmarti1424/sc-im.git
 cd sc-im/src/
 ```
 
-# Install
+## Install
 
 You can modify the Makefile by running `vim Makefile`, but this is not necessary in Fedora 27.  Simply run:
 
@@ -22,14 +20,11 @@ make
 sudo make install
 ```
 
-# Running command
+## Execute
 
 You can run sc-im by simply typing `scim <filename>`
 
-# Errata 
-
-If you need to link the sc-im binaries to your bin directory run:
-
+If you want to link the sc-im binaries to your bin directory run:
 ```bash
 sudo ln -s $(which scim) /bin/scim
 ```
