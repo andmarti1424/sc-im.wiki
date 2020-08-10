@@ -1,6 +1,3 @@
-
-# Follow these steps to get SC-IM built on FreeBSD
-
 ## Install dependencies
 ```
 # pkg install gmake bison git pkgconf
