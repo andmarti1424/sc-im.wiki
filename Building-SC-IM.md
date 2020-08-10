@@ -3,9 +3,10 @@
 SC-IM depends on `ncurses`.  
 Prefer building SC-IM linking to `ncursesw` rather than `ncurses` and setting the USELOCALE flag to prevent problems with special characters (extended ascii chars).
 
-Note that there are separate wiki pages for many systems and configurations, simply consult the sidebar:
+Note that there are separate wiki pages for many systems and configurations, simply consult the sidebar.
 - [FreeBSD](Installing-on-FreeBSD)
 - [Ubuntu](Ubuntu-with-XLSX-import-&-export)
+- [Fedora](Installing-on-Fedora-27)
 
 ## Build instructions for NetBSD
 
