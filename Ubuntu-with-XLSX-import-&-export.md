@@ -9,26 +9,6 @@ $ make
 $ sudo make install
 ```
 
-There can be an error on Ubuntu if you have not installed a YACC pre-processor.  These days Bison is prefered and can be used from the `` package in susing this snippet.
-
-```
-$ ##  Installs Bison and M4
-$ #
-$ sudo apt install libbison-dev
-   :
-
-$ ##  Use a symlink to point a yacc command at bison.
-$ #     * Use a location for a yacc command that is in your path
-$ #     * This example used "$HOME/.local/bin/" which is being in my PATH string
-$ #
-$ whereis bison
-bison: /usr/bin/bison.yacc /usr/bin/bison /usr/share/bison /usr/share/man/man1/bison.1.gz /usr/share/info/bison.info.gz
-$ ln -sv  /usr/bin/bison.yacc  $HOME/.local/bin/yacc
-$ 
-$ make
-   :
-   :
-```
 
 At this point, it is important to refresh the dynamic link library cache:
 ```
