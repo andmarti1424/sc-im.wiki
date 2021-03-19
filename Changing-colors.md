@@ -15,6 +15,8 @@ To apply a color to a type you have to use the :cellcolor command. See the diffe
 
 - HEADINGS Topmost (header) row that lists column names, and leftmost (header) column that lists row numbers.
 
+- HEADINGS_ODD The same that above but shown for odd columns.
+
 - MODE The text in the top right that indicates which mode SC-IM is currently in
 
 - NUMB The cell styling used for cells formatted as numbers (That are positive)
@@ -23,15 +25,19 @@ To apply a color to a type you have to use the :cellcolor command. See the diffe
 
 - DATEF The cell styling used for cells formated as dates
 
+- CELL_SELECTION - The row and column selection styling used on the HEADINGS to indicate the coordinates of the selected row.
+
+- CELL_SELECTION_SC The currently (focussed) cell.
+
+- GRID_PAIR: Color shown for even columns itself.
+
+- GRID_ODD: Color shown for odd columns itself.
+
 - EXPRESSION The cell styling used for cells that are the result of an expression
 
 - CELL_ERROR The cell styling used for when an expression results in an error (like dividing by zero)
 
 - CELL_NEGATIVE The cell that is used when a number (or expression) is a negative value.
-
-- CELL_SELECTION - The row and column selection styling used on the HEADINGS to indicate the coordinates of the selected row.
-
-- CELL_SELECTION_SC The currently (focussed) cell.
 
 - INFO_MSG The text in the top left corner just above "A" that will provide info messages "At column A" when you try and go past the farthest 
 column to the left
