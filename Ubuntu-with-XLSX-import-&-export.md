@@ -1,7 +1,7 @@
 Start by installing all required dependencies.
 
 ```
-$ sudo apt-get install bison libncurses5-dev libncursesw5-dev libxml2-dev libzip-dev
+$ sudo apt-get install bison libncurses5-dev libncursesw5-dev libxml2-dev libzip-dev pkg-config
 
 $ git clone https://github.com/jmcnamara/libxlsxwriter.git
 $ cd libxlsxwriter/
