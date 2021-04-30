@@ -10,7 +10,7 @@
 
 `>` — insert right-justified text.
 
-`x` — remove cell.
+`x` — remove cell content.
 
 `e` — edit a numeric value (vi-style editing)
 
@@ -36,13 +36,17 @@
 
 `fh` — decrease column width
 
+`fj` — increase row height
+
+`fk` — decrease row height
+
 ## Navigation
 
 You can use arrow keys...
 
 `h`, `j`, `k`, `l` — vi keys motion (or cursor keys).
 
-`gB13` — go to cell B13.
+`gtB13` — go to cell B13.
 
 Ctrl-f, Ctrl-b — page up or down (also pgup, pgdown).
 
@@ -68,24 +72,17 @@ Ctrl-f, Ctrl-b — page up or down (also pgup, pgdown).
 
 ## File-handling
 
-`W`<filename.asc> — write plain-text file.
+`:e txt `<filename.asc> — write plain-text file.
+`:e csv `<filename.csv> — write csv file.
+`:e mkd `<filename.mkd> — write mark down file.
 
-`P`<filename.sc> — write an .sc file.
+`:w `<filename.sc> — write an .sc file.
 
-`G`<filename.sc> — read (“get”) an .sc file.
 
 ## Importing `xlsx`  formulas
 
-    scim --xlsx_readformulas test.xlsx
+    sc-im --xlsx_readformulas test.xlsx
 
 ## Other resources
 
 * The embedded help is launched using command `:help`
-
-* `sc` includes a tutorial that you can launch from the command-line: 
-
-    sc /usr/share/doc/sc/tutorial.sc
-
-* The `man` page for `sc` is available online at:
-
-    http://n-t-roff.github.io/sc.1.html
