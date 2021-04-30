@@ -73,7 +73,9 @@ Ctrl-f, Ctrl-b — page up or down (also pgup, pgdown).
 ## File-handling
 
 `:e txt `<filename.asc> — write plain-text file.
+
 `:e csv `<filename.csv> — write csv file.
+
 `:e mkd `<filename.mkd> — write mark down file.
 
 `:w `<filename.sc> — write an .sc file.
