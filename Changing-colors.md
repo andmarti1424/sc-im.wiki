@@ -29,7 +29,7 @@ To apply a color to a type you have to use the :cellcolor command. See the diffe
 
 - CELL_SELECTION_SC The currently (focussed) cell.
 
-- GRID_PAIR: Color shown for even columns itself.
+- GRID_EVEN: Color shown for even columns itself.
 
 - GRID_ODD: Color shown for odd columns itself.
 
