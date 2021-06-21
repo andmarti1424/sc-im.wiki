@@ -17,7 +17,7 @@ Note that there are separate wiki pages for many systems and configurations, sim
 ## Build instructions for OSX
 
 Install homebrew if missing:
-```
+```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install homebrew/dupes/ncurses
 git clone https://github.com/andmarti1424/sc-im
@@ -25,13 +25,13 @@ brew link --force ncurses
 ```
 
 You should now see a bunch of /usr/local/lib/libncursesw\* file links needed by SC-IM.
-```
+```bash
 make
 ```
 If you have problem with colors see [this] (https://github.com/andmarti1424/sc-im/issues/107)
 
 If you want to build with xlsx import and export on OSX:
-```
+```bash
 # necessary for xlsx import
 brew install libzip
 # necessary for xlsx import
