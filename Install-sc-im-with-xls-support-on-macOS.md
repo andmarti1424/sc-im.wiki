@@ -24,7 +24,7 @@ sudo ln -s /usr/local/Cellar/libxml2/2.9.7/lib/pkgconfig/libxml-2.0.pc /usr/loca
 5. Clone SC-IM:
 
 ```bash
-git clone git@github.com:andmarti1424/sc-im.git
+git clone https://github.com/andmarti1424/sc-im
 ```
 
 6. Add additional config to SC-IM src/Makefile:
