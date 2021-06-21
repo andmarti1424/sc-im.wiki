@@ -18,7 +18,7 @@ Note that there are separate wiki pages for many systems and configurations, sim
 
 Install homebrew if missing:
 ```bash
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+curl -fsSL 'https://raw.githubusercontent.com/Homebrew/install/master/install' | ruby
 brew install homebrew/dupes/ncurses
 git clone https://github.com/andmarti1424/sc-im
 brew link --force ncurses
