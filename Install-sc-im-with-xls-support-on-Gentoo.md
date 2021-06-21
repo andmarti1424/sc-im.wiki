@@ -4,7 +4,7 @@ Add the latest unofficial ebuild for `dev-libs/libxlsxwriter`. See [Gentoo Bug 6
 
 Add the following unofficial `app-office/sc-im` ebuild, can build from git or tarball if you so choose:
 
-```
+```bash
 EAPI=6
 
 inherit toolchain-funcs
