@@ -30,9 +30,9 @@ git clone https://github.com/andmarti1424/sc-im
 6. Add additional config to SC-IM src/Makefile:
 
 ```makefile
-CFLAGS += -DXLS -I/usr/local/libxls/include
-LDFLAGS+= -L/usr/local/libxls/lib
-LDLIBS += -lxlsreader
+CFLAGS  += -DXLS -I/usr/local/libxls/include
+LDFLAGS += -L/usr/local/libxls/lib
+LDLIBS  += -lxlsreader
 ```
 
 7. Install SC-IM:
