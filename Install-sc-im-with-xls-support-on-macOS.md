@@ -1,23 +1,44 @@
+1. Install command line tools from Xcode.
 
-    Installing command line tools from Xcode.
-    Installing libxls via make from https://sourceforge.net/projects/libxls/files/libxls-1.4.0.zip/download
-    Installing libxml2 via brew at brew install libxml2
-    Linking libxml2 to pkgconfig with:
+2. Install [libxls](https://github.com/libxls/libxls) with make:
 
+```bash
+wget https://github.com/libxls/libxls/releases/download/v1.6.2/libxls-1.6.2.tar.gz
+tar -zxvf $_ && cd $_
+make
+sudo make install
+```
+
+3. Install libxml2:
+
+```bash
+brew install libxml2
+```
+
+4. Link libxml2 to pkgconfig with:
+
+```bash
 sudo ln -s /usr/local/Cellar/libxml2/2.9.7/lib/pkgconfig/libxml-2.0.pc /usr/local/lib/pkgconfig/libxml-2.0.pc
+```
 
-    Cloning SC-IM:
+5. Clone SC-IM:
 
+```bash
 git clone git@github.com:andmarti1424/sc-im.git
+```
 
-    Adding additional config to SC-IM src/Makefile:
+6. Add additional config to SC-IM src/Makefile:
 
+```makefile
 CFLAGS += -DXLS -I/usr/local/libxls/include
 LDFLAGS+= -L/usr/local/libxls/lib
 LDLIBS += -lxlsreader
+```
 
-    Installing SC-IM:
+7. Install SC-IM:
 
+```bash
 make clean
 make
-make install
+sudo make install
+```
