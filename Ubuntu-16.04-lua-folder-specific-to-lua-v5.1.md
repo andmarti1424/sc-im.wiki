@@ -14,9 +14,7 @@ ls /usr/include/lua5.1
 ln -s /usr/include/lua5.1/include* /usr/include/lua5.1
 ```
 
-3. You now have symbolic links to the libraries within lua5.1
-
-you can confirm this by redo-step 1.
+3. You now have symbolic links to the libraries within lua5.1(you can confirm this by redo-step 1)
 
 4. Now recompile sc-im
 
