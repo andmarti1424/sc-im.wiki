@@ -29,7 +29,7 @@ editor Makefile
 ```
 Changes to make to Makefile  
 xlsreader was not found in main-line Debian.
-```
+```diff
 -prefix=/usr
 +prefix=/usr/local/stow/sc-im
 -DFLT_PAGER := -DDFLT_PAGER=\"less\"
