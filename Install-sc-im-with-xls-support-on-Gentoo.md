@@ -42,7 +42,7 @@ RDEPEND="
 	docs? ( app-doc/doxygen )
 	lua? ( dev-lang/lua )
 	gnuplot? ( sci-visualization/gnuplot )
-	xls? ( dev-libs/libxlsxwriter dev-libs/libxml2 dev-libs/libzip )
+	xls? ( dev-libs/libxls dev-libs/libxlsxwriter dev-libs/libxml2 dev-libs/libzip )
 	tmux? ( app-misc/tmux )
 	xclip? ( x11-misc/xclip )
 "
