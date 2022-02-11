@@ -34,7 +34,7 @@ For legacy `.xls` file reading support, please refer to [this wiki page](https:/
 
 ## Configuration
 
-The file `~/.scimrc` contains configuration data. Here is an example.
+The file `~/.config/sc-im/scimrc` contains configuration data. Here is an example.
 
     set autocalc
     set numeric
