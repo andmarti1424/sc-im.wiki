@@ -19,7 +19,7 @@ Note that there are separate wiki pages for many systems and configurations, sim
 Install homebrew if missing:
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh | bash
-brew install homebrew/dupes/ncurses
+brew install ncurses
 git clone https://github.com/andmarti1424/sc-im
 brew link --force ncurses
 ```
