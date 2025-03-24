@@ -1,37 +1,43 @@
 1. Install command line tools from Xcode.
 
-2. Install [libxls](https://github.com/libxls/libxls) with make:
-
 ```bash
-wget https://github.com/libxls/libxls/releases/download/v1.6.2/libxls-1.6.2.tar.gz
-tar -zxvf $_ && cd $_
-make
-sudo make install
+xcode-select --install
 ```
 
-3. Install libxml2:
+2. Clone SC-IM:
+
+```bash
+git clone https://github.com/andmarti1424/sc-im
+cd sc-im
+```
+
+3. Install [libxls](https://github.com/libxls/libxls) with make:
+
+```bash
+curl -L https://github.com/libxls/libxls/releases/download/v1.6.3/libxls-1.6.3.tar.gz | tar -zxvf -
+cd libxls-1.6.3
+./configure
+make
+sudo make install
+cd ..
+```
+
+4. Install libxml2 (requires [Homebrew](https://brew.sh)):
 
 ```bash
 brew install libxml2
 ```
 
-4. Link libxml2 to pkgconfig with:
-
+5. Move to src directory:
 ```bash
-sudo ln -s /usr/local/Cellar/libxml2/2.9.7/lib/pkgconfig/libxml-2.0.pc /usr/local/lib/pkgconfig/libxml-2.0.pc
+cd src
 ```
 
-5. Clone SC-IM:
-
-```bash
-git clone https://github.com/andmarti1424/sc-im
-```
-
-6. Add additional config to SC-IM src/Makefile:
+6. Add the following to the Makefile (under `name` is a good spot):
 
 ```makefile
-CFLAGS  += -DXLS -I/usr/local/libxls/include
-LDFLAGS += -L/usr/local/libxls/lib
+CFLAGS  += -DXLS $(shell pkg-config --cflags libxml-2.0 libxls)
+LDFLAGS += $(shell pkg-config --libs libxml-2.0 libxls)
 LDLIBS  += -lxlsreader
 ```
 
