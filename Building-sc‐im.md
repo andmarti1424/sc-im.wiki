@@ -1,7 +1,7 @@
-# Building SC-IM
+# Building sc-im
 
-SC-IM depends on `ncurses`.  
-Prefer building SC-IM linking to `ncursesw` rather than `ncurses` and setting the USELOCALE flag to prevent problems with special characters (extended ascii chars).
+sc-im depends on `ncurses`.  
+Prefer building sc-im linking to `ncursesw` rather than `ncurses` and setting the USELOCALE flag to prevent problems with special characters (extended ascii chars).
 
 Note that there are separate wiki pages for many systems and configurations, simply consult the sidebar.
 - [FreeBSD](Installing-on-FreeBSD)
@@ -24,7 +24,7 @@ git clone https://github.com/andmarti1424/sc-im
 brew link --force ncurses
 ```
 
-You should now see a bunch of /usr/local/lib/libncursesw\* file links needed by SC-IM.
+You should now see a bunch of /usr/local/lib/libncursesw\* file links needed by sc-im.
 ```bash
 make
 ```
@@ -57,7 +57,7 @@ then go into sc-im/src folder and make.
 
 ## Build instructions for ArchLinux
 
-You might need to create some symlinks for ncursesw headers be found by SC-IM
+You might need to create some symlinks for ncursesw headers be found by sc-im
 
 NOTE: This was not needed in my Arch installation.
 
