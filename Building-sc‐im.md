@@ -6,7 +6,7 @@ Prefer building sc-im linking to `ncursesw` rather than `ncurses` and setting th
 Note that there are separate wiki pages for many systems and configurations, simply consult the sidebar.
 - [FreeBSD](Installing-on-FreeBSD)
 - [Ubuntu](Ubuntu-with-XLSX-import-&-export)
-- [Fedora](Installing-on-Fedora-27)
+- [Fedora](Building-sc‐im-with-xls-support-on-Fedora)
 
 ## Build instructions for NetBSD
 
