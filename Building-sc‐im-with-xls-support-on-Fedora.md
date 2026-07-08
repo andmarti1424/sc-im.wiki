@@ -14,6 +14,7 @@ sudo dnf install -y \
     libzip-devel \
     libxlsxwriter-devel \
     lua-devel \
+    yacc \
     gnuplot
 ```
 
